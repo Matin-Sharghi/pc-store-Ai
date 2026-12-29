@@ -132,10 +132,4 @@ pc-store/
 
 ---
 
-## 📌 وضعیت توسعه
 
-این مخزن یک پروژه در حال توسعه و بخشی از مسیر یادگیری Web Development است. قابلیت‌ها ممکن است در نسخه‌های بعدی تغییر کنند و هرگونه مشارکت یا پیشنهاد برای بهبود ساختار، تجربه کاربری و کیفیت کد مورد استقبال است.
-
-**Project type:** Personal Portfolio / Educational Project  
-**Development approach:** AI-assisted development with manual review  
-**Status:** Practice project — not production-ready
