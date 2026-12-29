@@ -1,0 +1,125 @@
+[
+  {
+    "id": "c1",
+    "category": "cpu",
+    "name": "Ryzen 5 7600",
+    "price": 14500000,
+    "socket": "AM5",
+    "watt": 90
+  },
+  {
+    "id": "c2",
+    "category": "cpu",
+    "name": "Core i7-14700K",
+    "price": 29000000,
+    "socket": "LGA1700",
+    "watt": 250
+  },
+  {
+    "id": "m1",
+    "category": "motherboard",
+    "name": "MSI B650M (mATX)",
+    "price": 11000000,
+    "socket": "AM5",
+    "ram": "DDR5",
+    "form": "mATX"
+  },
+  {
+    "id": "m2",
+    "category": "motherboard",
+    "name": "ASUS Z790 (ATX)",
+    "price": 19000000,
+    "socket": "LGA1700",
+    "ram": "DDR5",
+    "form": "ATX"
+  },
+  {
+    "id": "m3",
+    "category": "motherboard",
+    "name": "Gigabyte B760M DDR4",
+    "price": 9500000,
+    "socket": "LGA1700",
+    "ram": "DDR4",
+    "form": "mATX"
+  },
+  {
+    "id": "r1",
+    "category": "ram",
+    "name": "16GB DDR4 3200",
+    "price": 3500000,
+    "ram": "DDR4"
+  },
+  {
+    "id": "r2",
+    "category": "ram",
+    "name": "32GB DDR5 6000",
+    "price": 9000000,
+    "ram": "DDR5"
+  },
+  {
+    "id": "g1",
+    "category": "gpu",
+    "name": "RTX 4060",
+    "price": 27000000,
+    "watt": 115,
+    "length": 250
+  },
+  {
+    "id": "g2",
+    "category": "gpu",
+    "name": "RTX 4080 Super",
+    "price": 95000000,
+    "watt": 320,
+    "length": 340
+  },
+  {
+    "id": "k1",
+    "category": "cooler",
+    "name": "خنک‌کننده بادی کوچک",
+    "price": 1800000,
+    "sockets": ["AM5", "LGA1700"],
+    "height": 155,
+    "maxWatt": 150
+  },
+  {
+    "id": "k2",
+    "category": "cooler",
+    "name": "خنک‌کننده بادی دو برجه",
+    "price": 6000000,
+    "sockets": ["AM5", "LGA1700"],
+    "height": 168,
+    "maxWatt": 260
+  },
+  {
+    "id": "p1",
+    "category": "psu",
+    "name": "پاور 550 وات",
+    "price": 4500000,
+    "capacity": 550
+  },
+  {
+    "id": "p2",
+    "category": "psu",
+    "name": "پاور 850 وات",
+    "price": 9800000,
+    "capacity": 850
+  },
+  {
+    "id": "s1",
+    "category": "case",
+    "name": "کیس کوچک mATX",
+    "price": 3200000,
+    "forms": ["mATX"],
+    "maxGpu": 300,
+    "maxCooler": 160
+  },
+  {
+    "id": "s2",
+    "category": "case",
+    "name": "کیس میان‌برج ATX",
+    "price": 6500000,
+    "forms": ["ATX", "mATX"],
+    "maxGpu": 380,
+    "maxCooler": 175
+  }
+]
